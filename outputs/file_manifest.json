@@ -1,122 +1,118 @@
 [
-    {
-        "file": "README.txt",
-        "size_bytes": 1358
-    },
-    {
-        "file": "data/processed/go-basic.obo",
-        "size_bytes": 32227785
-    },
-    {
-        "file": "data/raw/NASA_OSD678_contrasts.csv",
-        "size_bytes": 30903
-    },
-    {
-        "file": "data/raw/NASA_OSD678_differential.csv",
-        "size_bytes": 250397931
-    },
-    {
-        "file": "data/raw/NASA_OSD678_normalized.csv",
-        "size_bytes": 13346936
-    },
-    {
-        "file": "figures/differential_expression_by_genotype_light.png",
-        "size_bytes": 175245
-    },
-    {
-        "file": "figures/directional_go_enrichment_heatmap.png",
-        "size_bytes": 185431
-    },
-    {
-        "file": "figures/go_namespace_distribution.png",
-        "size_bytes": 240536
-    },
-    {
-        "file": "figures/pca_factor_associations.png",
-        "size_bytes": 241201
-    },
-    {
-        "file": "figures/recurrent_biological_processes.png",
-        "size_bytes": 336727
-    },
-    {
-        "file": "figures/representative_gene_expression_changes.png",
-        "size_bytes": 540023
-    },
-    {
-        "file": "figures/rna_seq_experimental_design.png",
-        "size_bytes": 145909
-    },
-    {
-        "file": "figures/rna_seq_sample_pca.png",
-        "size_bytes": 201905
-    },
-    {
-        "file": "figures/top_directional_biological_processes.png",
-        "size_bytes": 693996
-    },
-    {
-        "file": "metadata/contrast_map.json",
-        "size_bytes": 2859
-    },
-    {
-        "file": "metadata/current_go_ids.txt",
-        "size_bytes": 23297
-    },
-    {
-        "file": "metadata/file_manifest.json",
-        "size_bytes": 2878
-    },
-    {
-        "file": "tables/directional_go_testable.csv",
-        "size_bytes": 4817041
-    },
-    {
-        "file": "tables/gene_recurrence.csv",
-        "size_bytes": 1340768
-    },
-    {
-        "file": "tables/gene_recurrence_annotated.csv",
-        "size_bytes": 2215593
-    },
-    {
-        "file": "tables/gene_recurrence_stats.csv",
-        "size_bytes": 2681925
-    },
-    {
-        "file": "tables/go_annotation_table.csv",
-        "size_bytes": 3911004
-    },
-    {
-        "file": "tables/go_enrichment_current.csv",
-        "size_bytes": 3528208
-    },
-    {
-        "file": "tables/pca_results.csv",
-        "size_bytes": 3308
-    },
-    {
-        "file": "tables/sample_metadata.csv",
-        "size_bytes": 1962
-    },
-    {
-        "file": "tables/significant_directional_annotated.csv",
-        "size_bytes": 483914
-    },
-    {
-        "file": "tables/significant_directional_go.csv",
-        "size_bytes": 451464
-    },
-    {
-        "file": "tables/significant_go_current.csv",
-        "size_bytes": 179466
-    },
-    {
-        "file": "tables/submission_gene_evidence.csv",
-        "size_bytes": 10807
-    },
-    {
-        "file": "tables/summary_directional.csv",
-        "size_bytes": 656
-    }
+  {
+    "file": "contrast_map.json",
+    "size_bytes": 2859
+  },
+  {
+    "file": "current_go_ids.txt",
+    "size_bytes": 23297
+  },
+  {
+    "file": "figures/differential_expression_by_genotype_light.png",
+    "size_bytes": 175245
+  },
+  {
+    "file": "figures/directional_go_enrichment_heatmap.png",
+    "size_bytes": 185431
+  },
+  {
+    "file": "figures/go_namespace_distribution.png",
+    "size_bytes": 240536
+  },
+  {
+    "file": "figures/pca_factor_associations.png",
+    "size_bytes": 241201
+  },
+  {
+    "file": "figures/README.md",
+    "size_bytes": 1208
+  },
+  {
+    "file": "figures/recurrent_biological_processes.png",
+    "size_bytes": 336727
+  },
+  {
+    "file": "figures/representative_gene_expression_changes.png",
+    "size_bytes": 540023
+  },
+  {
+    "file": "figures/rna_seq_experimental_design.png",
+    "size_bytes": 145909
+  },
+  {
+    "file": "figures/rna_seq_sample_pca.png",
+    "size_bytes": 201905
+  },
+  {
+    "file": "figures/top_directional_biological_processes.png",
+    "size_bytes": 693996
+  },
+  {
+    "file": "NASA_OSD678_contrasts.csv",
+    "size_bytes": 30903
+  },
+  {
+    "file": "NASA_OSD678_normalized.csv",
+    "size_bytes": 13346936
+  },
+  {
+    "file": "README.txt",
+    "size_bytes": 1940
+  },
+  {
+    "file": "tables/directional_go_testable.csv",
+    "size_bytes": 4817041
+  },
+  {
+    "file": "tables/gene_recurrence_annotated.csv",
+    "size_bytes": 2215593
+  },
+  {
+    "file": "tables/gene_recurrence_stats.csv",
+    "size_bytes": 2681925
+  },
+  {
+    "file": "tables/gene_recurrence.csv",
+    "size_bytes": 1340768
+  },
+  {
+    "file": "tables/go_annotation_table.csv",
+    "size_bytes": 3911004
+  },
+  {
+    "file": "tables/go_enrichment_current.csv",
+    "size_bytes": 3528208
+  },
+  {
+    "file": "tables/pca_results.csv",
+    "size_bytes": 3308
+  },
+  {
+    "file": "tables/README.md",
+    "size_bytes": 2017
+  },
+  {
+    "file": "tables/sample_metadata.csv",
+    "size_bytes": 1962
+  },
+  {
+    "file": "tables/significant_directional_annotated.csv",
+    "size_bytes": 483914
+  },
+  {
+    "file": "tables/significant_directional_go.csv",
+    "size_bytes": 451464
+  },
+  {
+    "file": "tables/significant_go_current.csv",
+    "size_bytes": 179466
+  },
+  {
+    "file": "tables/submission_gene_evidence.csv",
+    "size_bytes": 10807
+  },
+  {
+    "file": "tables/summary_directional.csv",
+    "size_bytes": 656
+  }
 ]
