@@ -1,0 +1,32 @@
+{
+    "('Col-0', 'Dark')": {
+        "log2fc": "Log2fc_(Col-0 & Wild Type & Ground Control & Dark Treatment)v(Col-0 & Wild Type & Space Flight & Dark Treatment)",
+        "pvalue": "P.value_(Col-0 & Wild Type & Ground Control & Dark Treatment)v(Col-0 & Wild Type & Space Flight & Dark Treatment)",
+        "fdr": "Adj.p.value_(Col-0 & Wild Type & Ground Control & Dark Treatment)v(Col-0 & Wild Type & Space Flight & Dark Treatment)"
+    },
+    "('Col-0', 'Light')": {
+        "log2fc": "Log2fc_(Col-0 & Wild Type & Ground Control & Light Treatment)v(Col-0 & Wild Type & Space Flight & Light Treatment)",
+        "pvalue": "P.value_(Col-0 & Wild Type & Ground Control & Light Treatment)v(Col-0 & Wild Type & Space Flight & Light Treatment)",
+        "fdr": "Adj.p.value_(Col-0 & Wild Type & Ground Control & Light Treatment)v(Col-0 & Wild Type & Space Flight & Light Treatment)"
+    },
+    "('phyD', 'Dark')": {
+        "log2fc": "Log2fc_(Col-0 & phyD mutant & Ground Control & Dark Treatment)v(Col-0 & phyD mutant & Space Flight & Dark Treatment)",
+        "pvalue": "P.value_(Col-0 & phyD mutant & Ground Control & Dark Treatment)v(Col-0 & phyD mutant & Space Flight & Dark Treatment)",
+        "fdr": "Adj.p.value_(Col-0 & phyD mutant & Ground Control & Dark Treatment)v(Col-0 & phyD mutant & Space Flight & Dark Treatment)"
+    },
+    "('phyD', 'Light')": {
+        "log2fc": "Log2fc_(Col-0 & phyD mutant & Ground Control & Light Treatment)v(Col-0 & phyD mutant & Space Flight & Light Treatment)",
+        "pvalue": "P.value_(Col-0 & phyD mutant & Ground Control & Light Treatment)v(Col-0 & phyD mutant & Space Flight & Light Treatment)",
+        "fdr": "Adj.p.value_(Col-0 & phyD mutant & Ground Control & Light Treatment)v(Col-0 & phyD mutant & Space Flight & Light Treatment)"
+    },
+    "('Ws', 'Dark')": {
+        "log2fc": "Log2fc_(Wassilewskija ecotype & Wild Type & Ground Control & Dark Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Dark Treatment)",
+        "pvalue": "P.value_(Wassilewskija ecotype & Wild Type & Ground Control & Dark Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Dark Treatment)",
+        "fdr": "Adj.p.value_(Wassilewskija ecotype & Wild Type & Ground Control & Dark Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Dark Treatment)"
+    },
+    "('Ws', 'Light')": {
+        "log2fc": "Log2fc_(Wassilewskija ecotype & Wild Type & Ground Control & Light Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Light Treatment)",
+        "pvalue": "P.value_(Wassilewskija ecotype & Wild Type & Ground Control & Light Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Light Treatment)",
+        "fdr": "Adj.p.value_(Wassilewskija ecotype & Wild Type & Ground Control & Light Treatment)v(Wassilewskija ecotype & Wild Type & Space Flight & Light Treatment)"
+    }
+}
