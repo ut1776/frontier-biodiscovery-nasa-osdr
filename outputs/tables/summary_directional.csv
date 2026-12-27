@@ -1,0 +1,13 @@
+Genotype,Light,Direction,GO_categories_tested,Significant_GO_categories,Input_genes,Background_genes
+Col-0,Dark,Flight-higher,2118,37,643,10332
+Col-0,Dark,Ground-Control-higher,2118,36,341,10332
+Col-0,Light,Flight-higher,2118,27,1966,10332
+Col-0,Light,Ground-Control-higher,2118,81,1874,10332
+Ws,Dark,Flight-higher,2112,53,435,9516
+Ws,Dark,Ground-Control-higher,2112,24,396,9516
+Ws,Light,Flight-higher,2118,64,1669,10212
+Ws,Light,Ground-Control-higher,2118,76,1738,10212
+phyD,Dark,Flight-higher,2118,2,23,10582
+phyD,Dark,Ground-Control-higher,2118,0,36,10582
+phyD,Light,Flight-higher,2118,53,1803,10332
+phyD,Light,Ground-Control-higher,2118,158,1937,10332

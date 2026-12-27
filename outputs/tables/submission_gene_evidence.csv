@@ -1,0 +1,56 @@
+Genotype,Light,Direction,TAIR,SYMBOL,GENENAME,GO_terms,log2FC,FDR
+phyD,Light,Ground-Control-higher,AT1G18550,,,44,2.22815921491819,5.68416061086636e-09
+phyD,Light,Ground-Control-higher,AT3G49650,,,44,1.43458043883166,8.64123780003932e-05
+phyD,Light,Ground-Control-higher,AT2G37420,,,36,3.04564100584662,5.05837967987681e-06
+phyD,Light,Ground-Control-higher,AT2G28620,RSW7,,36,2.66390643912121,0.0009381853618346
+phyD,Light,Ground-Control-higher,AT5G15510,TPXL5,,36,2.52496615455826,0.0074305394105298
+Ws,Light,Flight-higher,AT1G33980,ATUPF3|UPF3,"Involved in mRNA surveillance, detects exported mRNAs with truncated open reading frames and initiates nonsense-mediated mRNA decay (NMD)",27,-0.724131320770464,0.0008496650763629
+Ws,Light,Flight-higher,AT2G32415,AtRRP6L3|RRP6L3,,26,-0.725204041972949,0.0007448704123952
+Ws,Light,Flight-higher,AT1G30460,AtC3H11|ATCPSF30|CPSF30|OXT6,"Encodes AtCPSF30, the 30-KDa subunit of cleavage and polyadenylation specificity factor. AtCPSF30 is a probable processing endonuclease. Nucleus-localized RNA binding  protein capable of  interacting with itself and with calmodulin. Its RNA-binding  activity is inhibited by calmodulin in a calcium-dependent fashion.",25,-0.600233434894941,0.0108549923872317
+Ws,Light,Flight-higher,AT2G25355,,,25,-0.64298238048553,0.0380386692833589
+Ws,Light,Flight-higher,AT2G37340,AT-RS2Z33|ATRSZ33|RS2Z33|RSZ33,encodes an RS-containing Zinc knuckle protein with molecular mass of 33kDa that is localized to nuclear specks.,24,-0.959764113352421,1.4259865743233502e-15
+Ws,Dark,Flight-higher,AT4G10340,LHCB5,photosystem II encoding the light-harvesting chlorophyll a/b binding protein CP26 of the antenna system of the photosynthetic apparatus,23,-1.96861498850547,0.0002191631104547
+Col-0,Light,Ground-Control-higher,AT3G06650,ACLB-1,One of the two genes encoding subunit B of the trimeric enzyme ATP Citrate lyase,23,0.592103894079584,0.0003334882158224
+Ws,Dark,Flight-higher,AT5G54270,LHCB3|LHCB3*1,Lhcb3 protein is a component of the main light harvesting chlorophyll a/b-protein complex of Photosystem II (LHC II).,23,-2.29279865597277,0.0009458435261524
+Ws,Dark,Flight-higher,AT1G29930,AB140|CAB1|CAB140|LHCB1.3,"Subunit of light-harvesting complex II (LHCII),which absorbs light and transfers energy to the photosynthetic reaction center.",23,-2.1526760394886,0.0019866094812267
+Ws,Dark,Flight-higher,AT3G27690,DEG13|LHCB2|LHCB2.3|LHCB2.4,Encodes Lhcb2.4.  Belongs to the Lhc super-gene family encodes the light-harvesting chlorophyll a/b-binding (LHC) proteins that constitute the antenna system of the photosynthetic apparatus.,23,-2.31311347288098,0.0084990157407635
+Col-0,Light,Ground-Control-higher,AT5G49460,ACLB-2,One of the two genes encoding subunit B of the cytosolic enzyme ATP Citrate Lyase (ACL),23,0.520808496723543,0.011984270419703
+Ws,Dark,Flight-higher,AT2G05070,LHCB2|LHCB2.2,Encodes Lhcb2.2.  Belongs to the Lhc super-gene family encodes the light-harvesting chlorophyll a/b-binding (LHC) proteins that constitute the antenna system of the photosynthetic apparatus.,23,-1.88746670192269,0.0130326866381543
+Col-0,Light,Ground-Control-higher,AT1G18550,,,22,1.81060082521214,1.82585003747531e-06
+Col-0,Dark,Ground-Control-higher,AT5G64740,CESA6|E112|IXR2|PRC1,"Encodes a cellulose synthase isomer. CESA6 mutants have cellulose defect in the primary cell wall. Multiple lines of evidence suggest that CESA6, along with CESA1 and CESA3 are present in the same plasma membrane complex for cellulose biosynthesis. CESA2 and CESA5 are related to CESA6, having partially redundant roles.  As inferred from the null role of secondary wall-type CesAs, included in a set of five primary wall-type CesAs that may support trichome cell wall thickening.",22,0.593797758074084,5.63416415852261e-06
+Col-0,Light,Ground-Control-higher,AT3G49650,,,22,1.62661259342802,6.08010916880107e-06
+Col-0,Dark,Ground-Control-higher,AT5G09870,CESA5|MUM3,"Encodes a cellulose synthase isomer, related to CESA6.  As inferred from the null role of secondary wall-type CesAs, included in a set of five primary wall-type CesAs that may support trichome cell wall thickening.",22,0.997280814257995,0.007428952381257
+Col-0,Dark,Ground-Control-higher,AT2G21770,CESA09|CESA9,"cellulose synthase, related to CESA6.",22,3.00760167299412,0.0207127659356668
+Col-0,Dark,Ground-Control-higher,AT5G05170,ATCESA3|ATH-B|CESA3|CEV1|ELI1|IXR1|MRE1,"Encodes a cellulose synthase isomer. CESA3 mutants have cellulose defect in the primary cell wall. Multiple lines of evidence suggest that CESA3, along with CESA1 and CESA6 are present in the same plasma membrane complex for cellulose biosynthesis.  As inferred from the null role of secondary wall-type CesAs, included in a set of five primary wall-type CesAs that may support trichome cell wall thickening.",22,0.251976850644183,0.0425740603516999
+Col-0,Dark,Flight-higher,AT2G34420,LHB1B2|LHCB1.5,Photosystem II type I chlorophyll            a/b-binding protein,21,-5.4252009718441,4.95146322636145e-14
+Col-0,Dark,Flight-higher,AT3G08940,LHCB4.2,"Lhcb4.2 protein (Lhcb4.2, protein involved in the light harvesting complex of photosystem II",21,-4.17913285222454,9.82187261650594e-13
+Col-0,Dark,Flight-higher,AT5G54270,LHCB3|LHCB3*1,Lhcb3 protein is a component of the main light harvesting chlorophyll a/b-protein complex of Photosystem II (LHC II).,21,-4.22991078083553,1.7590474482370797e-11
+Col-0,Dark,Flight-higher,AT2G05070,LHCB2|LHCB2.2,Encodes Lhcb2.2.  Belongs to the Lhc super-gene family encodes the light-harvesting chlorophyll a/b-binding (LHC) proteins that constitute the antenna system of the photosynthetic apparatus.,21,-4.26875779499243,4.67542906431982e-11
+Col-0,Dark,Flight-higher,AT1G29930,AB140|CAB1|CAB140|LHCB1.3,"Subunit of light-harvesting complex II (LHCII),which absorbs light and transfers energy to the photosynthetic reaction center.",21,-3.8892873652047,7.58997696416258e-10
+Col-0,Light,Ground-Control-higher,AT3G11170,AtFAD7|FAD7|FADD,"Chloroplastic enzyme responsible for the synthesis of 16:3 and 18:3 fatty acids from galactolipids, sulpholipids and phosphatidylglycerol. Uses ferredoxin as electron donor. Gene expression is induced by wounding in shoot and root. The wound-response in shoot is independent of jasmonic acid mediated pathway whereas the root response is mediated by jasmonic acid.",20,1.82286368929243,2.82291589300093e-17
+Ws,Light,Ground-Control-higher,AT1G18550,,,20,1.90006724544405,9.56751053889151e-07
+Ws,Light,Ground-Control-higher,AT3G49650,,,20,1.24445057774843,0.0009150831774885
+phyD,Light,Flight-higher,AT2G44410,STUbL6,,18,-0.895499095367773,0.0006088084814044
+phyD,Light,Flight-higher,AT4G28270,ATRMA2|RMA2,Encodes a RING finger E3 ubiquitin ligase. Binds and ubiquitinates ABP1 in vivo and in vitro.,18,-0.787898871707248,0.0031268836119832
+phyD,Light,Flight-higher,AT5G02880,UPL4,encodes a ubiquitin-protein ligase containing a HECT domain. There are six other HECT-domain UPLs in Arabidopsis.,18,-0.618694658242749,0.0059789391773823
+Ws,Light,Ground-Control-higher,AT5G25900,ATKO1|CYP701A3|GA3,Encodes a member of the CYP701A cytochrome p450 family that is involved in later steps of the gibberellin biosynthetic pathway.,18,0.459644102463701,0.0144180748180424
+Ws,Light,Ground-Control-higher,AT3G12780,PGK1|PGKp1,nuclear phosphoglycerate kinase (PGK1),17,1.78542850857894,2.6732051865508502e-14
+Ws,Light,Ground-Control-higher,AT1G56190,cPGK2|PGK2|PGKp2,,17,1.7640974456261,2.3128256423282698e-11
+phyD,Light,Flight-higher,AT3G53230,AtCDC48B,,17,-1.79855495940945,7.9583239988083e-09
+phyD,Light,Flight-higher,AT3G09840,ATCDC48|AtCDC48A|CDC48|CDC48A,"Encodes a cell division cycle protein, a member of AAA-type ATPases gene family. Expressed throughout the plant in regions of cell division. Within the cell, sub-cellular localization varies depending on the stage of the cell cycle.Mutants in which the expression of CDC48A is altered show defects in cytokinesis, cell expansion and cell differentiation.",17,-0.887692282464461,2.35241267443752e-07
+Col-0,Light,Flight-higher,AT4G03430,EMB2770|STA1,"Encodes a nuclear protein similar to the human U5 small ribonucleoprotein-associated 102-kD protein and to the yeast pre-mRNA splicing factors Prp1p and Prp6p. STA1 expression is upregulated by cold stress, and the sta1-1 mutant is defective in the splicing of the cold-induced COR15A gene. Luciferase imaging was used to isolate a recessive mutant, sta1-1, with enhanced stability of the normally unstable luciferase transcript. This mutation also causes the stabilization of some endogenous gene transcripts and has a range of developmental and stress response phenotypes.",16,-0.981989431053722,2.31497403258043e-06
+Col-0,Light,Flight-higher,AT2G32600,,,16,-1.09670442987421,1.85890711251141e-05
+Col-0,Light,Flight-higher,AT5G28740,,,16,-0.602565287208911,0.0002093184735254
+Col-0,Light,Flight-higher,AT3G18790,,,16,-0.717509728751651,0.0011931729449953
+Col-0,Light,Flight-higher,AT5G64270,,,16,-0.619676018971028,0.0048144137089745
+Col-0,Dark,Ground-Control-higher,AT1G79610,ATNHX6|NHX6,,16,1.41842215917874,0.0445913930076848
+Ws,Dark,Ground-Control-higher,AT4G21120,AAT1|AtCAT1|CAT1,"Encodes a member of the cationic amino acid transporter (CAT) subfamily of amino acid polyamine choline transporters. Mediates efficient uptake of Lys, Arg and Glu in a yeast system.",11,3.20336478140208,2.03777511486093e-05
+Ws,Dark,Ground-Control-higher,AT5G41800,,,11,0.907076435500322,0.0130596722830891
+Ws,Dark,Ground-Control-higher,AT3G61430,ATPIP1|PIP1|PIP1;1|PIP1A,a member of the plasma membrane intrinsic protein subfamily PIP1. localizes to the plasma membrane and exhibits water transport activity in Xenopus oocyte. expressed ubiquitously and protein level decreases slightly during leaf development.,10,1.71027415167974,1.8868445085158e-07
+Ws,Dark,Ground-Control-higher,AT2G32270,ZIP3,A member of Zrt- and Irt-related protein (ZIP) family.  transcript is induced in response to zinc deficiency in the root. also response to iron deficiency.,10,3.68087444457924,0.0124156789991705
+Ws,Dark,Ground-Control-higher,AT5G27150,AT-NHX1|ATNHX|ATNHX1|NHX1,"Encodes a vacuolar sodium/proton antiporter involved in salt tolerance, ion homeostasis, and leaf development.",10,0.620620426647172,0.0127958895222875
+phyD,Dark,Flight-higher,AT1G66580,RPL10C|SAG24|uL16x,,2,-0.548494910783326,0.0113309306116769
+phyD,Dark,Flight-higher,AT2G37190,uL11z,,2,-0.479559899638655,0.0147174775966834
+phyD,Dark,Flight-higher,AT2G33370,uL14z,,2,-0.558246170275768,0.0278744862009756
+phyD,Dark,Flight-higher,AT4G09800,RPS18C|uS13x,"encodes a ribosomal protein S18C, a constituent of the small subunit of the ribosomal complex",2,-0.469236057113263,0.0344933509164447
+phyD,Dark,Flight-higher,AT3G46040,RPS15AD|uS8x,Regulated by TCP20.,2,-0.51954608789308,0.0383755253597484
