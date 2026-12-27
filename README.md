@@ -15,10 +15,11 @@ Do plant genotypes differing in polyamine-pathway biology show different root-ve
 
 The planned primary contrast is a genotype difference in the root-versus-shoot flight effect:
 
-\[
-D_g = LFC_{g,root} - LFC_{g,shoot}, \qquad
-\Delta_g = D_g - D_{Col-0}.
-\]
+$$
+D_g = \\mathrm{LFC}_{g,\\mathrm{root}} - \\mathrm{LFC}_{g,\\mathrm{shoot}},
+\\qquad
+\\Delta_g = D_g - D_{\\mathrm{Col\\text{-}0}}.
+$$
 
 This is a planned analysis, not a completed result. The current repository validates OSD-971 sample and assay metadata; it does **not** yet report a completed raw-count differential-expression interaction model for OSD-971.
 
