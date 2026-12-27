@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local analysis data and temporary exports
+data/raw/
+data/interim/
+data/processed/
+*.tmp
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
