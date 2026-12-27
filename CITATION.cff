@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research workflow or its code, please cite it as follows."
+title: "Frontier BioDiscovery: NASA OSDR Space Crops Research Workflow"
+authors:
+  - family-names: Tabbsum
+    given-names: Umar
+    affiliation: "Frontier BioDiscovery"
+version: 1.0.0
+date-released: 2026-12-27
+repository-code: "https://github.com/ut1776/frontier-biodiscovery-nasa-osdr"
+abstract: >-
+  Reproducible research workflow for discovery and validation of NASA OSDR
+  plant biology datasets, focused on Arabidopsis transcriptomic responses
+  associated with spaceflight. Includes OSD-971 primary-study metadata
+  validation and a separate OSD-678 exploratory supporting pilot.
+keywords:
+  - NASA OSDR
+  - space biology
+  - Space Crops
+  - Arabidopsis
+  - transcriptomics
+  - reproducible research
