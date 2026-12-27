@@ -1,53 +1,58 @@
 # Research Strategy
 
-## Purpose
+## Scope
 
-Frontier BioDiscovery will develop two scientifically distinct proposals using NASA Open Science Data Repository (OSDR) data. The objective is to identify meaningful biological questions, establish that available data can address them, and present feasible, reproducible research plans.
+The current Frontier BioDiscovery competition project is focused on the **Space Crops** track of DrivenData's *Data to Discovery: Advancing Space Crops & Astronaut Health*. It is built around one primary study and one separate supporting pilot. The repository does not currently contain a completed Precision Health proposal.
 
-## Track A — Space Crops
+## Primary research question — OSD-971 / GLDS-791
 
-**Working title:** SPACEFLORA-X: Molecular and Physiological Features of Plant Resilience in Spaceflight Environments
+**Question:** Do Arabidopsis genotypes differing in polyamine-pathway biology show different root-versus-shoot transcriptional responses associated with spaceflight, relative to the Col-0 reference genotype?
 
-**Research direction:** Determine which plant molecular or physiological responses are associated with spaceflight or relevant spaceflight-like conditions, and whether those responses point to actionable features for reliable crop production.
+OSD-971 contains 72 RNA-seq samples: 36 flight and 36 ground-control samples, split between root and shoot tissues and six genotype labels. The documented design has three biological samples per genotype within each flight-by-tissue group. The two cuao3 knockdown labels are retained as distinct genotypes rather than merged.
 
-Dataset selection will establish the plant species, tissue, mission or analog setting, exposure groups, controls, assay types, sample counts, and availability of relevant measurements. The final proposal will focus on the crop outcome best supported by the selected studies, such as growth, nutritional quality, yield, or stress resilience.
+The planned genotype-specific tissue contrast is:
 
-## Track B — Precision Health
+\[
+D_g = LFC_{g,root} - LFC_{g,shoot}
+\]
 
-**Working title:** ASTRA-HEALTH: Molecular Signatures Relevant to Human Health and Adaptation During Spaceflight
+and the primary difference relative to Col-0 is:
 
-**Research direction:** Examine biological patterns associated with spaceflight exposure that may inform astronaut health, resilience, or future countermeasure research.
+\[
+\Delta_g = D_g - D_{Col-0}.
+\]
 
-Dataset selection will establish which human and model-organism studies address the same biological question, what tissues and assays are represented, and whether study designs include appropriate controls or repeated measures. Evidence from model organisms will complement, not be conflated with, human evidence.
+This targets the genotype-by-flight-by-tissue interaction. The model plan is a negative-binomial RNA-seq analysis with flight, tissue, genotype, and estimable interactions; effect sizes and uncertainty; model diagnostics; and false-discovery-rate control. Batch terms will be included only when supported by the design and estimable. If the full interaction cannot be estimated reliably, the analysis will be narrowed and reported as exploratory rather than overstated.
 
-## Shared scientific approach
+**Current evidence status:** Notebook 02 validates the OSD-971 sample inventory, group structure, API/ISA metadata correspondence, assay records, and sequencing-file inventory. The full OSD-971 raw-count differential-expression interaction analysis has not yet been completed in this repository. The hypothesis is therefore proposed, not confirmed.
 
-1. Search the OSDR catalogue and retrieve study-level and sample-level metadata.
-2. Review source study descriptions, experimental design, controls, organisms, tissues, assay platforms, and available data files.
-3. Select datasets based on biological relevance and comparability, not accession number alone.
-4. Define one primary research question and a small number of supporting questions for each track.
-5. Specify statistical methods, covariates, limitations, and independent validation where feasible.
-6. Preserve provenance for downloaded data, processing steps, derived tables, and figures.
-7. Report uncertainty and study heterogeneity; do not interpret cross-study differences as biological effects without appropriate support.
+## Supporting pilot — OSD-678 / GLDS-612
 
-## Dataset selection standard
+OSD-678 is a separate Arabidopsis leaf RNA-seq study with 36 samples across flight/ground, genotype, and light conditions. Notebook 03 analyzes NASA-provided processed expression and differential-expression resources and performs downstream summaries, directional Gene Ontology (GO) analysis, gene-recurrence analysis, PCA, and figure generation.
 
-A study is a candidate only when its metadata and source documentation establish:
-- relevance to the track's biological question;
-- a clearly described organism, sample type, and experimental context;
-- identifiable exposure groups and controls, where required;
-- a usable assay or outcome relevant to the question;
-- sufficient sample-level information to define the intended comparison;
-- accessible data and applicable reuse terms.
+The pilot provides experience with the OSDR data structure and exploratory analytical workflow. It is not pooled with OSD-971, does not establish the OSD-971 interaction, and is not independent validation of the polyamine-pathway hypothesis. GO terms are hierarchical and overlapping; counts of significant terms must not be interpreted as counts of independent mechanisms. PCA is descriptive, not causal evidence.
 
-Earlier accession suggestions are leads only, not confirmed evidence. The candidate list will be built from actual API results and checked against OSDR study records.
+## Analytical safeguards
 
-## Scope and interpretation
+1. Preserve the original study, accession, assay, sample, and contrast identifiers.
+2. Keep separate experiments separate unless a defensible harmonization strategy is established.
+3. Verify the experimental design and group sizes before fitting models.
+4. Use a clearly defined tested-gene universe for enrichment analyses.
+5. Report effect sizes, uncertainty, multiple-testing procedures, and model diagnostics.
+6. Distinguish confirmatory analyses from exploratory analyses and hypotheses.
+7. Do not infer that flight-versus-ground contrasts isolate microgravity; other mission-associated factors may differ.
+8. Avoid translating model-plant molecular associations directly into crop yield, nutritional quality, or mission-readiness claims without appropriate measurements and validation.
 
-The proposals should be ambitious in significance but narrow enough to be completed within the Phase 2 schedule. Differences in species, tissues, hardware, mission, growth conditions, assay technology, and processing will be considered explicitly.
+## Phase 2 priorities
 
-The project will distinguish findings directly observed in selected datasets, patterns supported across independent studies, hypotheses requiring validation, and possible implications for future missions.
+1. Retrieve and document the OSD-971 count data and relevant annotation resources.
+2. Reconcile sample identifiers and design covariates against the validated metadata.
+3. Audit estimability, replication, dispersion, and power before selecting the final model.
+4. Fit the planned interaction model where justified; otherwise document a narrower estimable analysis.
+5. Perform pathway-level analysis with versioned annotations and an explicit gene universe.
+6. Compare the planned estimands with the published OSD-971 analysis to define the incremental contribution accurately.
+7. Publish reproducible code, permitted derived data, and complete provenance; prepare a manuscript only if the results support a defensible contribution.
 
-## Data attribution
+## Dataset attribution
 
-All OSDR datasets used will be cited according to OSDR data citation guidance. See [NASA OSDR](https://osdr.nasa.gov/), the [OSDR Biological Data API](https://visualization.osdr.nasa.gov/biodata/api/), and the [DrivenData problem description](https://www.drivendata.org/competitions/314/data-to-discovery-propose/page/996/).
+Cite NASA OSDR accessions and associated publications according to OSDR guidance. Primary study: OSD-971 / GLDS-791, DOI [10.26030/j57a-7q73](https://doi.org/10.26030/j57a-7q73). Associated publication: [10.1038/s41526-026-00663-4](https://doi.org/10.1038/s41526-00663-4) (verify DOI link in the source record before publication).
