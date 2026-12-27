@@ -55,4 +55,4 @@ The pilot provides experience with the OSDR data structure and exploratory analy
 
 ## Dataset attribution
 
-Cite NASA OSDR accessions and associated publications according to OSDR guidance. Primary study: OSD-971 / GLDS-791, DOI [10.26030/j57a-7q73](https://doi.org/10.26030/j57a-7q73). Associated publication: [10.1038/s41526-026-00663-4](https://doi.org/10.1038/s41526-00663-4) (verify DOI link in the source record before publication).
+Cite NASA OSDR accessions and associated publications according to OSDR guidance. Primary study: OSD-971 / GLDS-791, DOI [10.26030/j57a-7q73](https://doi.org/10.26030/j57a-7q73). Associated publication: [10.1038/s41526-026-00663-4](https://doi.org/10.1038/s41526-026-00663-4) (verify DOI link in the source record before publication).
