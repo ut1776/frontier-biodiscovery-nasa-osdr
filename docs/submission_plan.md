@@ -1,73 +1,41 @@
 # Competition Submission Plan
 
-## Decision: submit to both tracks
+## Active track: Space Crops
 
-The competition permits teams to submit to one or both tracks. Frontier BioDiscovery will prepare two separate submissions:
-
-1. **Space Crops** — a PDF focused on plant biology and space-grown crop systems.
-2. **Precision Health** — a PDF focused on astronaut health and biological adaptation.
-
-These are separate scientific proposals, not two versions of the same proposal. Each will have its own research question, selected OSDR studies, analysis plan, mission relevance, Phase 2 plan, AI use statement, and references.
+Frontier BioDiscovery's current proposal is for the **Space Crops** track only. The research question is based on OSD-971 / GLDS-791, with OSD-678 / GLDS-612 used only as a separate supporting pilot. The repository does not claim that a Precision Health proposal has been prepared.
 
 ## Required PDF structure
 
-Each track submission is one PDF with four sections:
+The Space Crops submission is one PDF containing:
 
-1. **Proposed research** — up to 3 pages.
-2. **Phase 2 plan** — up to 1 page.
-3. **AI use statement** — up to 1 page.
+1. **Proposed research** — maximum 3 pages.
+2. **Phase 2 plan** — maximum 1 page.
+3. **AI use statement** — maximum 1 page.
 4. **References** — no page limit.
 
-Use US Letter or A4 paper, margins of at least one inch, font size of at least 11 pt, and single spacing or greater. Follow the current official competition instructions in case of updates.
+Formatting requirements documented for the proposal: US Letter, margins of at least one inch, font size of at least 11 pt, and single spacing or greater. Check the live DrivenData instructions before upload in case requirements have changed.
 
-## What each proposal must establish
+## Submission readiness
 
-### Proposed research
-- A clear, original research question and its significance.
-- A direct connection to NASA's Decadal Survey guiding questions and mission needs.
-- At least one relevant NASA OSDR dataset, identified by accession and described accurately.
-- Study design, sample numbers, conditions, controls, assays, and relevant limitations.
-- A feasible analytical approach and the biological insight expected from it.
-- Supporting literature and OSDR dataset citations.
+The proposal document has been prepared as a six-page PDF with the required section limits: three pages for proposed research, one page for the Phase 2 plan, one page for the AI use statement, and one page of references. The PDF is maintained in private working storage rather than this public repository.
 
-### Phase 2 plan
-- A realistic schedule for April–December 2027.
-- Research responsibilities and authorship roles.
-- Analysis, validation, interpretation, and manuscript preparation milestones.
-- A suitable open-access peer-reviewed journal and its AI policy.
-- A plan for sharing permitted code, methods, and derived outputs.
+This repository does not have evidence of a completed DrivenData upload. After uploading, verify the correct Space Crops submission entry and retain the platform confirmation.
 
-### AI use statement
-If AI tools are used in preparing a submission, identify the tool and version, describe when and how it was used, and explain the human review of its output. Include an accurate statement in each submission. Do not send competition data to third-party hosted models or inference services unless expressly permitted by the competition and applicable data terms.
+## Phase 2 execution priorities
 
-## Schedule
+1. Retrieve and document OSD-971 count data and versioned annotation resources.
+2. Reconcile sample identifiers and design covariates against the validated metadata.
+3. Assess model estimability, replication, dispersion, and statistical power.
+4. Fit the planned genotype-by-flight-by-tissue interaction model where justified.
+5. Conduct pathway analysis with a defined tested-gene universe and versioned annotations.
+6. Compare the proposed estimands with the published OSD-971 analysis and state the incremental contribution precisely.
+7. Share permitted code, methods, and derived outputs with complete provenance.
+8. Prepare a manuscript only if the analysis supports a defensible contribution.
 
-| Milestone | Date |
-|---|---|
-| Optional midpoint drafts | January 11, 2027, 11:59 p.m. UTC |
-| Final submissions | February 23, 2027, 11:59 p.m. UTC |
-| Phase 2 research period | April–December 2027 |
+## Timeline
 
-Midpoint drafts are optional. They provide an opportunity for feedback but do not replace the final submissions.
+The competition's Phase 2 research period is April–December 2027. The midpoint and final submission deadlines are listed on the [official DrivenData competition page](https://www.drivendata.org/competitions/314/data-to-discovery-propose/page/996/); verify the live schedule before submission.
 
-## Submission destinations
+## AI disclosure
 
-- [Space Crops midpoint draft](https://www.drivendata.org/competitions/314/submissions/extra/184/)
-- [Precision Health midpoint draft](https://www.drivendata.org/competitions/314/submissions/extra/185/)
-- [Space Crops final submission](https://www.drivendata.org/competitions/314/submissions/extra/183/)
-- [Precision Health final submission](https://www.drivendata.org/competitions/314/submissions/extra/182/)
-
-Upload each PDF to its matching track page and confirm the displayed submission status.
-
-## Working order
-
-1. Complete the OSDR study inventory.
-2. Select suitable studies for each track.
-3. Finalize one primary research question per track.
-4. Develop each analysis plan from the selected data and study designs.
-5. Draft and review both proposals against the judging criteria.
-6. Prepare the two PDFs and submit them separately.
-
-## Publication and repository handling
-
-This public repository is for research infrastructure, documentation, and reproducible code. Keep proposal drafts and material that should remain unpublished for competition eligibility in private working storage until submission. Do not upload restricted data or share competition materials outside the team. Confirm the current official rules before making material public.
+The proposal includes an AI use statement identifying the tool, version, dates, tasks, and human review responsibilities. Keep that statement consistent with the actual tools and assistance used. Do not claim that AI generated biological measurements or independently validated scientific conclusions.
