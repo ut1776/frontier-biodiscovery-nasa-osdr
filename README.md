@@ -1,5 +1,10 @@
 # Frontier BioDiscovery
 
+[![Competition](https://img.shields.io/badge/Competition-Data%20to%20Discovery-153e75?style=for-the-badge)](https://www.drivendata.org/competitions/314/data-to-discovery-propose/)
+[![NASA OSDR](https://img.shields.io/badge/Data-NASA%20OSDR-0b6e99?style=for-the-badge)](https://osdr.nasa.gov/)
+[![Research tracks](https://img.shields.io/badge/Tracks-Space%20Crops%20%2B%20Precision%20Health-247a58?style=for-the-badge)](docs/research_strategy.md)
+[![Validation](https://img.shields.io/badge/CI-Artifact%20checks-blue?style=for-the-badge)](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/actions)
+
 <p align="center">
   <strong>Two research tracks. One mission: make space exploration more sustainable and protect crew health.</strong><br/>
   <a href="https://www.drivendata.org/competitions/314/data-to-discovery-propose/">DrivenData · Data to Discovery</a> &nbsp;|&nbsp;
@@ -7,21 +12,9 @@
   <a href="docs/quickstart.md">Start here: project tutorial</a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/space-crops-growth.svg" alt="Conceptual animated illustration of plants growing in a space habitat" width="49%"/>
-  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/precision-health-repertoire.svg" alt="Conceptual animated illustration of IgM antibodies and mission sampling phases" width="49%"/>
-</p>
-
-<p align="center"><em>Both visuals are conceptual illustrations, not NASA photographs, measured biological trajectories, or experimental results.</em></p>
-
 **Frontier BioDiscovery** is an independent research effort using public NASA space-biology datasets to investigate two separate questions: how plants respond to spaceflight, and how human antibody repertoires vary across long-duration missions. The project is participating in DrivenData's **Data to Discovery: Advancing Space Crops & Astronaut Health** challenge.
 
 > **NASA connection, stated accurately:** NASA operates the Open Science Data Repository (OSDR) as part of its Biological and Physical Sciences research ecosystem. The DrivenData challenge is administered under a contract for NASA's Center of Excellence for Collaborative Innovation. Frontier BioDiscovery is an independent participant team—not a NASA office, NASA employee group, NASA contractor, or NASA-endorsed research team.
-
-[![Competition](https://img.shields.io/badge/Competition-Data%20to%20Discovery-153e75?style=for-the-badge)](https://www.drivendata.org/competitions/314/data-to-discovery-propose/)
-[![NASA OSDR](https://img.shields.io/badge/Data-NASA%20OSDR-0b6e99?style=for-the-badge)](https://osdr.nasa.gov/)
-[![Research tracks](https://img.shields.io/badge/Tracks-Space%20Crops%20%2B%20Precision%20Health-247a58?style=for-the-badge)](docs/research_strategy.md)
-[![Validation](https://img.shields.io/badge/CI-Artifact%20checks-blue?style=for-the-badge)](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/actions)
 
 ## Project readiness snapshot
 
@@ -65,10 +58,6 @@ NASA's Veggie and Advanced Plant Habitat are actual plant-research facilities ab
 
 ### 1. Space Crops — plant response and crop resilience
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/space-crops-growth.svg" alt="Illustrative space crop growth animation" width="82%"/>
-</p>
-
 **Primary study — [OSD-971 / GLDS-791](https://osdr.nasa.gov/bio/repo/data/studies/OSD-971)**
 
 - *Genetic alterations of the putrescine metabolic pathway attenuate plant responses to spaceflight.*
@@ -84,29 +73,11 @@ NASA's Veggie and Advanced Plant Habitat are actual plant-research facilities ab
 - The committed pilot figures below come from OSD-678—not OSD-971.
 - OSD-678 is not pooled with OSD-971 and is not presented as independent confirmation of the OSD-971 hypothesis.
 
-#### Space Crops — existing exploratory figures
-
-These figures are from the OSD-678 supporting pilot. They are descriptive/exploratory and should not be interpreted as final OSD-971 results.
-
-| Experimental design and sample structure | Sample-level PCA |
-|---|---|
-| ![OSD-678 experimental design](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/rna_seq_experimental_design.png) | ![OSD-678 sample PCA](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/rna_seq_sample_pca.png) |
-
-| Differential expression overview | Directional GO enrichment |
-|---|---|
-| ![Differential expression by genotype and light](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/differential_expression_by_genotype_light.png) | ![Directional GO enrichment heatmap](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/directional_go_enrichment_heatmap.png) |
-
-| Recurrent biological processes | Representative gene-expression changes |
-|---|---|
-| ![Recurrent biological processes](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/recurrent_biological_processes.png) | ![Representative gene expression changes](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/representative_gene_expression_changes.png) |
+**Exploratory figure files:** The OSD-678 supporting-pilot figures are retained in the repository, but are not embedded in this README. [Browse the Space Crops figure files](outputs/figures/).
 
 [Browse all Space Crops figures](outputs/figures/) · [Space Crops research notes](space_crops/README.md)
 
 ### 2. Precision Health — individual IgM antibody-repertoire dynamics
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/precision-health-repertoire.svg" alt="Illustrative antibody repertoire animation" width="82%"/>
-</p>
 
 **Primary study — [OSD-316 / GLDS-316 / PRJNA627324](https://osdr.nasa.gov/bio/repo/data/studies/OSD-316)**
 
@@ -115,11 +86,7 @@ These figures are from the OSD-678 supporting pilot. They are descriptive/explor
 - Our proposed reanalysis emphasizes participant-resolved clonotype persistence and turnover, shared versus individual trajectories, and baseline-relative postflight recovery.
 - This is a small observational dataset; it cannot support broad population-level or causal conclusions by itself.
 
-#### Precision Health — pilot evidence figures
-
-| IGH germline assignment rates | Productivity-field parsing audit |
-|---|---|
-| ![OSD-316 IGH assignment rates](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/precision_health/figures/fig01_osd316_igh_assignment_rates.svg) | ![OSD-316 productivity parse audit](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/precision_health/figures/fig02_osd316_productivity_parse.svg) |
+**Pilot figure files:** The two Precision Health SVG figures are retained in the repository, but are not embedded in this README. [Browse the Precision Health figure files](outputs/precision_health/figures/).
 
 The deterministic pilot processed 2,000 reads from each of 33 sequencing runs (66,000 reads total) using IgBLAST 1.22.0 and OGRDB human IGH reference release 10. Complete V/D/J assignment was 96.4939%. The initial productivity-field parse classified 60,252 reads as **UNCLASSIFIED**; this is an unresolved technical parsing/annotation limitation, not evidence of biological nonproductivity.
 
