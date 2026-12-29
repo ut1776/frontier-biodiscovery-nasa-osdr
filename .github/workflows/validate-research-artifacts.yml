@@ -1,0 +1,56 @@
+name: Validate research artifacts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate notebooks and derived CSV files
+        run: |
+          python - <<'PY'
+          import csv
+          import json
+          from pathlib import Path
+
+          notebooks = sorted(Path(".").rglob("*.ipynb"))
+          csv_files = sorted(Path("outputs").rglob("*.csv")) if Path("outputs").exists() else []
+
+          if not notebooks:
+              raise SystemExit("No Jupyter notebooks found.")
+
+          for path in notebooks:
+              with path.open(encoding="utf-8") as handle:
+                  notebook = json.load(handle)
+              if not isinstance(notebook.get("cells"), list):
+                  raise SystemExit(f"{path}: missing notebook cells array")
+              if "nbformat" not in notebook:
+                  raise SystemExit(f"{path}: missing nbformat metadata")
+              print(f"Notebook OK: {path}")
+
+          for path in csv_files:
+              with path.open(encoding="utf-8", newline="") as handle:
+                  rows = list(csv.reader(handle, strict=True))
+              if not rows:
+                  raise SystemExit(f"{path}: empty CSV")
+              width = len(rows[0])
+              if any(len(row) != width for row in rows[1:]):
+                  raise SystemExit(f"{path}: inconsistent CSV column counts")
+              print(f"CSV OK: {path} ({len(rows) - 1} data rows)")
+
+          print(f"Validated {len(notebooks)} notebooks and {len(csv_files)} derived CSV files.")
+          PY

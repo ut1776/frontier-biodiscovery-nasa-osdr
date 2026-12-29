@@ -26,7 +26,7 @@ The proposal, *Individual IgM Antibody-Repertoire Dynamics During Long-Duration 
 - **Pilot processing:** 2,000 deterministically sampled reads per run (66,000 total), processed with IgBLAST 1.22.0 and OGRDB human immunoglobulin germline reference release 10.
 - **Pilot annotation:** mean V, D, and J assignment rates of 99.9955%, 96.5909%, and 99.8970%, respectively; complete V/D/J assignment was 96.4939%.
 - **Productivity caveat:** the initial parsed productivity field yielded 0 YES, 5,748 NO, and 60,252 UNCLASSIFIED records. The large unclassified fraction is an annotation/parsing limitation requiring explicit resolution; it is not evidence that those reads are biologically nonproductive.
-- **Metadata crosswalk:** a subsequent ENA-to-OSDR audit matched 33/33 sequencing runs, with 33/33 participant agreements and 33/33 group agreements. The audit CSV is part of the working analysis and should be committed with its provenance before treating the mapping as independently reproducible from this repository.
+- **Metadata crosswalk:** a subsequent working-analysis ENA-to-OSDR audit reported 33/33 run-to-sample matches and 33/33 participant- and group-label agreements. These are aggregate counts only; the row-level crosswalk and validation log are not yet public, so independent reproduction remains outstanding and is a Phase 2 gate.
 - **Inference limits:** five cosmonauts and four controls do not support broad population-level or causal claims. Unequal follow-up schedules, read subsampling, and assay/metadata limitations must remain explicit. Read-based estimates are not absolute B-cell counts, and non-detection is not proof of biological absence.
 
 The detailed evidence ledger, current status, and Phase 2 analysis plan are in [docs/precision_health_research.md](docs/precision_health_research.md). The repository now also contains a [Precision Health evidence package](outputs/precision_health/README.md) with aggregate CSV tables, scalable SVG figures, captions, and provenance notes. The crosswalk summary records the reported 33/33 checks; the row-level crosswalk CSV remains outstanding.
@@ -53,7 +53,7 @@ See [space_crops/README.md](space_crops/README.md) and the existing [Space Crops
 
 ## Reproducibility
 
-The notebooks are designed for Jupyter-compatible environments. Install the shared Python dependencies with:
+The notebooks are designed for Jupyter-compatible environments. A GitHub Actions workflow validates notebook JSON structure and the syntax/column consistency of derived CSV artifacts on pushes and pull requests. This is a lightweight artifact-integrity check; it does not rerun the biological analyses or validate scientific conclusions. Install the shared Python dependencies with:
 
 ```bash
 python -m pip install -r requirements.txt
