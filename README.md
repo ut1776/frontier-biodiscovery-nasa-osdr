@@ -23,6 +23,17 @@
 [![Research tracks](https://img.shields.io/badge/Tracks-Space%20Crops%20%2B%20Precision%20Health-247a58?style=for-the-badge)](docs/research_strategy.md)
 [![Validation](https://img.shields.io/badge/CI-Artifact%20checks-blue?style=for-the-badge)](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/actions)
 
+## Project readiness snapshot
+
+The repository is maintained as an open research workspace. **Documentation and artifact-structure checks are current; the scientific work and competition submission are not represented as complete.** The following boundaries are intentional:
+
+- **Space Crops:** OSD-971 / GLDS-791 is the primary study. Sample/assay inventory validation is documented, but the primary raw-count differential-expression interaction analysis is not complete. OSD-678 / GLDS-612 figures are a separate exploratory pilot only.
+- **Precision Health:** the 66,000-read pilot and aggregate 33/33 accession-audit counts are documented. The row-level ENA-to-OSDR crosswalk and validation log are not committed, so the audit is not independently reproducible from this repository. The productivity parser's 60,252 UNCLASSIFIED records remain an unresolved technical issue, not a biological finding.
+- **Submission:** proposal PDFs are maintained outside this public repository. This repository does not assert that either track's PDF has been uploaded to DrivenData; confirm each track's submission receipt on the competition platform.
+- **Automation:** GitHub Actions checks notebook JSON, derived CSV structure, local README links, and SVG XML well-formedness. It does not execute notebooks, reproduce biological analyses, validate scientific interpretations, or verify competition uploads.
+
+See [the final readiness and handoff checklist](docs/final_readiness.md) for the remaining evidence required before scientific and submission completion.
+
 ## What is Data to Discovery?
 
 The challenge asks researchers to reuse existing OSDR data to generate **new, publishable findings** relevant to future human spaceflight. It has two tracks:
