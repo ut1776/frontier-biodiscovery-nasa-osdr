@@ -65,8 +65,8 @@ jobs:
 
           readmes = sorted(root.rglob("README.md")) + [root / "README.md"]
           checked = set()
-          link_pattern = re.compile(r'!?\\[[^\\]]*\\]\\(([^)]+)\\)')
-          img_pattern = re.compile(r'<img\\b[^>]*?src=["\\']([^"\\']+)["\\']', re.IGNORECASE)
+          link_pattern = re.compile(r'!?\[[^\]]*\]\(([^)]+)\)')
+          img_pattern = re.compile(r"""<img\b[^>]*?src=["']([^"']+)["']""", re.IGNORECASE)
           failures = []
           for readme in readmes:
               if readme in checked or not readme.exists():
