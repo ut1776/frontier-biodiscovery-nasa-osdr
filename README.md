@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <img src="assets/space-crops-growth.svg" alt="Conceptual animated illustration of plants growing in a space habitat" width="49%"/>
-  <img src="assets/precision-health-repertoire.svg" alt="Conceptual animated illustration of IgM antibodies and mission sampling phases" width="49%"/>
+  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/space-crops-growth.svg" alt="Conceptual animated illustration of plants growing in a space habitat" width="49%"/>
+  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/precision-health-repertoire.svg" alt="Conceptual animated illustration of IgM antibodies and mission sampling phases" width="49%"/>
 </p>
 
 <p align="center"><em>Both visuals are conceptual illustrations, not NASA photographs, measured biological trajectories, or experimental results.</em></p>
@@ -66,7 +66,7 @@ NASA's Veggie and Advanced Plant Habitat are actual plant-research facilities ab
 ### 1. Space Crops — plant response and crop resilience
 
 <p align="center">
-  <img src="assets/space-crops-growth.svg" alt="Illustrative space crop growth animation" width="82%"/>
+  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/space-crops-growth.svg" alt="Illustrative space crop growth animation" width="82%"/>
 </p>
 
 **Primary study — [OSD-971 / GLDS-791](https://osdr.nasa.gov/bio/repo/data/studies/OSD-971)**
@@ -90,22 +90,22 @@ These figures are from the OSD-678 supporting pilot. They are descriptive/explor
 
 | Experimental design and sample structure | Sample-level PCA |
 |---|---|
-| ![OSD-678 experimental design](outputs/figures/rna_seq_experimental_design.png) | ![OSD-678 sample PCA](outputs/figures/rna_seq_sample_pca.png) |
+| ![OSD-678 experimental design](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/rna_seq_experimental_design.png) | ![OSD-678 sample PCA](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/rna_seq_sample_pca.png) |
 
 | Differential expression overview | Directional GO enrichment |
 |---|---|
-| ![Differential expression by genotype and light](outputs/figures/differential_expression_by_genotype_light.png) | ![Directional GO enrichment heatmap](outputs/figures/directional_go_enrichment_heatmap.png) |
+| ![Differential expression by genotype and light](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/differential_expression_by_genotype_light.png) | ![Directional GO enrichment heatmap](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/directional_go_enrichment_heatmap.png) |
 
 | Recurrent biological processes | Representative gene-expression changes |
 |---|---|
-| ![Recurrent biological processes](outputs/figures/recurrent_biological_processes.png) | ![Representative gene expression changes](outputs/figures/representative_gene_expression_changes.png) |
+| ![Recurrent biological processes](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/recurrent_biological_processes.png) | ![Representative gene expression changes](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/figures/representative_gene_expression_changes.png) |
 
 [Browse all Space Crops figures](outputs/figures/) · [Space Crops research notes](space_crops/README.md)
 
 ### 2. Precision Health — individual IgM antibody-repertoire dynamics
 
 <p align="center">
-  <img src="assets/precision-health-repertoire.svg" alt="Illustrative antibody repertoire animation" width="82%"/>
+  <img src="https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/assets/precision-health-repertoire.svg" alt="Illustrative antibody repertoire animation" width="82%"/>
 </p>
 
 **Primary study — [OSD-316 / GLDS-316 / PRJNA627324](https://osdr.nasa.gov/bio/repo/data/studies/OSD-316)**
@@ -119,7 +119,7 @@ These figures are from the OSD-678 supporting pilot. They are descriptive/explor
 
 | IGH germline assignment rates | Productivity-field parsing audit |
 |---|---|
-| ![OSD-316 IGH assignment rates](outputs/precision_health/figures/fig01_osd316_igh_assignment_rates.svg) | ![OSD-316 productivity parse audit](outputs/precision_health/figures/fig02_osd316_productivity_parse.svg) |
+| ![OSD-316 IGH assignment rates](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/precision_health/figures/fig01_osd316_igh_assignment_rates.svg) | ![OSD-316 productivity parse audit](https://raw.githubusercontent.com/ut1776/frontier-biodiscovery-nasa-osdr/main/outputs/precision_health/figures/fig02_osd316_productivity_parse.svg) |
 
 The deterministic pilot processed 2,000 reads from each of 33 sequencing runs (66,000 reads total) using IgBLAST 1.22.0 and OGRDB human IGH reference release 10. Complete V/D/J assignment was 96.4939%. The initial productivity-field parse classified 60,252 reads as **UNCLASSIFIED**; this is an unresolved technical parsing/annotation limitation, not evidence of biological nonproductivity.
 
