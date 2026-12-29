@@ -16,7 +16,7 @@ This checklist separates what is present in the public repository from work that
 - [x] Precision Health pilot figures and aggregate evidence tables are published with caveats.
 - [x] NASA/DrivenData relationship is described without implying team affiliation or endorsement.
 - [x] GitHub Actions structural checks cover required repository paths, figure assets, remote/local README image links, notebooks, derived CSVs, SVG XML, and PDF signatures for any proposal PDFs committed under `submission/`.
-- [ ] Remove obsolete merged branches. The available connected GitHub actions in this workspace do not expose branch deletion; use GitHub's [Branches page](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/branches) to delete only the three obsolete branches after confirming `main` contains the desired work.
+- [x] Remove obsolete merged branches. Live GitHub verification confirms that `main` is the only remaining branch.
 
 ## Space Crops — scientific completion gates
 
@@ -49,7 +49,7 @@ This checklist separates what is present in the public repository from work that
 
 ## Competition submission gates
 
-- [ ] Confirm the latest official rules, required file format, eligibility, and deadline on the [DrivenData competition page](https://www.drivendata.org/competitions/314/data-to-discovery-propose/).
+- [x] Recheck the current official rules, proposal format, eligibility, and deadline on the [DrivenData competition page](https://www.drivendata.org/competitions/314/data-to-discovery-propose/). The current Phase 1 format is one PDF per track: proposed research (up to 3 pages), Phase 2 plan (up to 1 page), AI-use statement (up to 1 page), and references (no page limit); US Letter or A4, margins at least 1 inch, font at least 11 point, single spacing or greater. Final deadline: February 23, 2027, 11:59 p.m. UTC.
 - [ ] Verify the final Space Crops proposal PDF locally against the current source and required page/format rules.
 - [ ] Verify the final Precision Health proposal PDF locally against the current source and required page/format rules.
 - [ ] Upload each PDF to its matching track in the official competition platform.
