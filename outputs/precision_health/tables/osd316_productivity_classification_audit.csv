@@ -1,0 +1,4 @@
+classification,read_count,total_sampled_reads,fraction,percentage,interpretation
+YES,0,66000,0.000000,0.0000,"No YES values were recovered by the pilot parser; do not interpret as biological absence."
+NO,5748,66000,0.087091,8.7091,"Parsed NO category; productivity logic requires validation."
+UNCLASSIFIED,60252,66000,0.912909,91.2909,"Unresolved annotation or parsing category; not evidence of biological nonproductivity."
