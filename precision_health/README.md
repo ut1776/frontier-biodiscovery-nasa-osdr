@@ -34,7 +34,7 @@ A deterministic pilot sampled 2,000 reads from each of the 33 runs (66,000 reads
 
 The unclassified productivity field is a technical limitation requiring validation of output parsing, sequence orientation, junction/frame interpretation, stop-codon logic, and the precise productivity definition. It must not be interpreted as biological nonproductivity.
 
-A subsequent accession-based ENA-to-OSDR crosswalk matched **33/33 runs**, with **33/33 participant agreements** and **33/33 group agreements**. The validation artifact, `osd316_accession_based_sample_crosswalk.csv`, has been generated in the working analysis; it still needs to be added to this repository with its provenance for full repository-level reproducibility.
+A subsequent accession-based ENA-to-OSDR audit reported **33/33 run-to-sample matches, 33/33 participant agreements, and 33/33 group agreements**. This repository now includes the aggregate validation summary, but not the row-level `osd316_accession_based_sample_crosswalk.csv`; participant identifiers and per-run mappings have not been synthesized. See the [evidence package](../outputs/precision_health/README.md) and its provenance notes.
 
 ## Analysis boundaries
 
@@ -74,3 +74,8 @@ The proposed April–December 2027 work will prioritize:
 ## Submission status
 
 The Precision Health proposal is maintained as a separate competition submission from Space Crops. The final proposal PDF and submission-only materials remain in private working storage. This public repository does not claim that the proposal has been uploaded to DrivenData.
+
+
+## Figures and derived tables
+
+The repository evidence package includes publication-style SVG figures for assignment performance and the productivity-field parsing audit, plus machine-readable CSV summaries and captions. These figures intentionally use aggregate pilot values; they do not imply run-level or participant-level visualizations. Open [Figure 1](../outputs/precision_health/figures/fig01_osd316_igh_assignment_rates.svg) and [Figure 2](../outputs/precision_health/figures/fig02_osd316_productivity_parse.svg).
