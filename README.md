@@ -1,80 +1,173 @@
 # Frontier BioDiscovery
 
-**NASA Open Science Data Repository (OSDR) research | DrivenData: Data to Discovery — Space Crops & Precision Health**
+<p align="center">
+  <strong>Two research tracks. One mission: make space exploration more sustainable and protect crew health.</strong><br/>
+  <a href="https://www.drivendata.org/competitions/314/data-to-discovery-propose/">DrivenData · Data to Discovery</a> &nbsp;|&nbsp;
+  <a href="https://osdr.nasa.gov/">NASA Open Science Data Repository</a> &nbsp;|&nbsp;
+  <a href="docs/quickstart.md">Start here: project tutorial</a>
+</p>
 
-Frontier BioDiscovery is an independent, reproducible research project using NASA OSDR studies to investigate biological responses associated with spaceflight. The repository maintains **two distinct research tracks** with separate questions, datasets, analyses, and competition proposals.
+<p align="center">
+  <img src="assets/space-crops-growth.svg" alt="Conceptual animated illustration of plants growing in a space habitat" width="49%"/>
+  <img src="assets/precision-health-repertoire.svg" alt="Conceptual animated illustration of IgM antibodies and mission sampling phases" width="49%"/>
+</p>
 
-## Research tracks
+<p align="center"><em>Both visuals are conceptual illustrations, not NASA photographs, measured biological trajectories, or experimental results.</em></p>
 
-| Track | Research focus | Primary study | Status |
-|---|---|---|---|
-| [Space Crops](space_crops/README.md) | Genotype-by-flight-by-tissue transcriptional responses in Arabidopsis | OSD-971 / GLDS-791; OSD-678 / GLDS-612 is a separate supporting pilot | Proposal and exploratory validation work maintained separately |
-| [Precision Health](precision_health/README.md) | Individual IgM antibody-repertoire dynamics during long-duration spaceflight | OSD-316 / GLDS-316 / PRJNA627324 | Proposal prepared; source-level pilot and metadata validation documented |
+**Frontier BioDiscovery** is an independent research effort using public NASA space-biology datasets to investigate two separate questions: how plants respond to spaceflight, and how human antibody repertoires vary across long-duration missions. The project is participating in DrivenData's **Data to Discovery: Advancing Space Crops & Astronaut Health** challenge.
 
-The two tracks are **not pooled**. Plant-model findings are not treated as evidence of human outcomes, and the Precision Health proposal does not claim that the Space Crops datasets validate human immune findings.
+> **NASA connection, stated accurately:** NASA operates the Open Science Data Repository (OSDR) as part of its Biological and Physical Sciences research ecosystem. The DrivenData challenge is administered under a contract for NASA's Center of Excellence for Collaborative Innovation. Frontier BioDiscovery is an independent participant team—not a NASA office, NASA employee group, NASA contractor, or NASA-endorsed research team.
 
-## Precision Health — current research question
+[![Competition](https://img.shields.io/badge/Competition-Data%20to%20Discovery-153e75?style=for-the-badge)](https://www.drivendata.org/competitions/314/data-to-discovery-propose/)
+[![NASA OSDR](https://img.shields.io/badge/Data-NASA%20OSDR-0b6e99?style=for-the-badge)](https://osdr.nasa.gov/)
+[![Research tracks](https://img.shields.io/badge/Tracks-Space%20Crops%20%2B%20Precision%20Health-247a58?style=for-the-badge)](docs/research_strategy.md)
+[![Validation](https://img.shields.io/badge/CI-Artifact%20checks-blue?style=for-the-badge)](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/actions)
 
-**How do individual IgM antibody repertoires change across preflight, in-flight, and postflight sampling, and which repertoire features distinguish shared responses from participant-specific trajectories?**
+## What is Data to Discovery?
 
-The proposal, *Individual IgM Antibody-Repertoire Dynamics During Long-Duration Spaceflight*, focuses on participant-resolved temporal patterns in clonotype persistence and turnover and baseline-relative postflight recovery. It acknowledges the original OSD-316 publication and does not claim first discovery of spaceflight-associated repertoire changes. The proposed contribution is a reproducible, participant-level reanalysis with a distinct emphasis on persistence, turnover, and individual recovery trajectories.
+The challenge asks researchers to reuse existing OSDR data to generate **new, publishable findings** relevant to future human spaceflight. It has two tracks:
 
-### Precision Health evidence and safeguards
+| 🌱 Space Crops | 🧬 Precision Health |
+|---|---|
+| Find genetic, environmental, or systems-level insights that may improve crop reliability, nutrition, or yield on long missions. | Find candidate biomarkers, predictive models, or countermeasure targets that may improve individual risk assessment and resilience in spaceflight. |
+| Our focus: Arabidopsis thaliana gene-expression responses under spaceflight-related conditions. | Our focus: individual IgM antibody-repertoire dynamics across preflight, in-flight, and postflight sampling. |
 
-- **Primary dataset:** OSD-316 / GLDS-316 / PRJNA627324; DOI [10.26030/52jr-2e46](https://doi.org/10.26030/52jr-2e46).
-- **Study design:** five cosmonauts, four ground controls, 33 sequencing runs, and six collection windows spanning preflight, in-flight, and postflight observations.
-- **Pilot processing:** 2,000 deterministically sampled reads per run (66,000 total), processed with IgBLAST 1.22.0 and OGRDB human immunoglobulin germline reference release 10.
-- **Pilot annotation:** mean V, D, and J assignment rates of 99.9955%, 96.5909%, and 99.8970%, respectively; complete V/D/J assignment was 96.4939%.
-- **Productivity caveat:** the initial parsed productivity field yielded 0 YES, 5,748 NO, and 60,252 UNCLASSIFIED records. The large unclassified fraction is an annotation/parsing limitation requiring explicit resolution; it is not evidence that those reads are biologically nonproductive.
-- **Metadata crosswalk:** a subsequent working-analysis ENA-to-OSDR audit reported 33/33 run-to-sample matches and 33/33 participant- and group-label agreements. These are aggregate counts only; the row-level crosswalk and validation log are not yet public, so independent reproduction remains outstanding and is a Phase 2 gate.
-- **Inference limits:** five cosmonauts and four controls do not support broad population-level or causal claims. Unequal follow-up schedules, read subsampling, and assay/metadata limitations must remain explicit. Read-based estimates are not absolute B-cell counts, and non-detection is not proof of biological absence.
+**Competition website:** [Data to Discovery — official DrivenData competition page](https://www.drivendata.org/competitions/314/data-to-discovery-propose/)
 
-The detailed evidence ledger, current status, and Phase 2 analysis plan are in [docs/precision_health_research.md](docs/precision_health_research.md). The repository now also contains a [Precision Health evidence package](outputs/precision_health/README.md) with aggregate CSV tables, scalable SVG figures, captions, and provenance notes. The crosswalk summary records the reported 33/33 checks; the row-level crosswalk CSV remains outstanding.
+**Current Phase 1 deadline:** February 23, 2027, 11:59 p.m. UTC. The published challenge roadmap describes proposal development in Phase 1, preliminary analysis in Phase 2A (April–July 2027), and open-access manuscript preparation in Phase 2B (August–December 2027). See the official page for current rules and dates.
 
-### Precision Health notebooks
+## Why this is a real NASA space-biology research effort
 
-1. [OSDR dataset discovery](<notebooks/Precision%20Health/01-nasa-osdr-precision-health-dataset-discovery.ipynb>)
-2. [Study-design and data audit](<notebooks/Precision%20Health/02-astronaut-health-study-design-and-data-audit.ipynb>)
-3. [Astronaut biomarker analysis](<notebooks/Precision%20Health/03-astronaut-health-and-biomarker-analysis.ipynb>)
-4. [Spaceflight nutrition cross-study validation](<notebooks/Precision%20Health/04-spaceflight-nutrition-cross-study-validation.ipynb>)
-5. [Integrated findings and mission implications](<notebooks/Precision%20Health/05-precision-health-integrated-findings-mission.ipynb>)
+NASA's OSDR is a U.S. government research-data resource—not a generic space-themed dataset collection. NASA describes OSDR as a repository for biological and environmental data from spaceflight and space-relevant experiments, including omics, physiological, phenotypic, behavioral, bioimaging, and environmental information. It supports reuse of research to inform fundamental biology and future exploration.
 
-Notebook 05 is an exploratory synthesis and includes an earlier OSD-316 participant-mapping status. A subsequent working-analysis audit reported 33/33 run-to-sample matches, 33/33 participant agreements, and 33/33 group agreements. The repository includes aggregate validation counts only; the row-level crosswalk CSV is still outstanding. Do not treat the notebook's earlier “mapping not available” output as the current status.
+- [NASA Science — About OSDR](https://science.nasa.gov/biological-physical/data/osdr/)
+- [NASA TechPort — Open Science Data Repository project](https://techport.nasa.gov/projects/145034)
+- [NASA — Space Biology and Plant Biology](https://science.nasa.gov/biological-physical/focus-areas/plant-biology/)
+- [NASA — Vegetable Production System (Veggie)](https://science.nasa.gov/mission/veggie/)
+- [NASA — Advanced Plant Habitat](https://science.nasa.gov/mission/advanced-plant-habitat/)
 
-## Space Crops
+NASA's Veggie and Advanced Plant Habitat are actual plant-research facilities aboard the International Space Station. They help researchers study plant growth in microgravity and the potential role of fresh crops in future space food systems. The OSD-971 study record identifies NASA as a sponsoring agency and lists support from the NASA Space Biology Program (grant 80NSSC19K1483), alongside other support. The competition itself is administered by DrivenData via a contract for [NASA's Center of Excellence for Collaborative Innovation](https://www.nasa.gov/).
 
-The Space Crops workstream remains separate:
+**What our team does:** reanalyze existing public records and data, document methods, and develop reproducible research. We do not operate ISS experiments or claim that NASA has reviewed or endorsed our conclusions.
 
-- **Primary study — OSD-971 / GLDS-791:** Arabidopsis RNA-seq across flight/ground conditions, root/shoot tissues, and six genotype labels.
-- **Supporting pilot — OSD-678 / GLDS-612:** a separate Arabidopsis leaf RNA-seq study. It is not pooled with OSD-971 and does not independently validate the primary hypothesis.
-- The planned genotype-by-flight-by-tissue interaction remains a hypothesis until the primary OSD-971 count analysis is completed.
+## Our research tracks
 
-See [space_crops/README.md](space_crops/README.md) and the existing [Space Crops research strategy](docs/research_strategy.md).
+### 1. Space Crops — plant response and crop resilience
 
-## Reproducibility
+<p align="center">
+  <img src="assets/space-crops-growth.svg" alt="Illustrative space crop growth animation" width="82%"/>
+</p>
 
-The notebooks are designed for Jupyter-compatible environments. A GitHub Actions workflow validates notebook JSON structure and the syntax/column consistency of derived CSV artifacts on pushes and pull requests. This is a lightweight artifact-integrity check; it does not rerun the biological analyses or validate scientific conclusions. Install the shared Python dependencies with:
+**Primary study — [OSD-971 / GLDS-791](https://osdr.nasa.gov/bio/repo/data/studies/OSD-971)**
 
-```bash
-python -m pip install -r requirements.txt
-```
+- *Genetic alterations of the putrescine metabolic pathway attenuate plant responses to spaceflight.*
+- Organism: *Arabidopsis thaliana*.
+- Assay: RNA sequencing / transcription profiling.
+- Mission context: APEX-08, International Space Station, Veggie platform.
+- Research focus: whether altered putrescine metabolism is associated with different transcriptional responses under spaceflight conditions, including pathways related to stress and photosynthesis.
 
-Notebooks may retrieve public metadata or source data from NASA OSDR and other public repositories. Re-runs require network access where applicable and may differ as upstream records or annotations change. Record retrieval dates, accession identifiers, software versions, and source-file provenance.
+**Separate supporting pilot — [OSD-678 / GLDS-612](https://osdr.nasa.gov/bio/repo/data/studies/OSD-678)**
 
-## Data stewardship and responsible interpretation
+- CARA (Characterizing Arabidopsis Root Attractions) study.
+- Examines genotype and light-condition patterns in Arabidopsis grown aboard the ISS.
+- The committed pilot figures below come from OSD-678—not OSD-971.
+- OSD-678 is not pooled with OSD-971 and is not presented as independent confirmation of the OSD-971 hypothesis.
 
+#### Space Crops — existing exploratory figures
+
+These figures are from the OSD-678 supporting pilot. They are descriptive/exploratory and should not be interpreted as final OSD-971 results.
+
+| Experimental design and sample structure | Sample-level PCA |
+|---|---|
+| ![OSD-678 experimental design](outputs/figures/rna_seq_experimental_design.png) | ![OSD-678 sample PCA](outputs/figures/rna_seq_sample_pca.png) |
+
+| Differential expression overview | Directional GO enrichment |
+|---|---|
+| ![Differential expression by genotype and light](outputs/figures/differential_expression_by_genotype_light.png) | ![Directional GO enrichment heatmap](outputs/figures/directional_go_enrichment_heatmap.png) |
+
+| Recurrent biological processes | Representative gene-expression changes |
+|---|---|
+| ![Recurrent biological processes](outputs/figures/recurrent_biological_processes.png) | ![Representative gene expression changes](outputs/figures/representative_gene_expression_changes.png) |
+
+[Browse all Space Crops figures](outputs/figures/) · [Space Crops research notes](space_crops/README.md)
+
+### 2. Precision Health — individual IgM antibody-repertoire dynamics
+
+<p align="center">
+  <img src="assets/precision-health-repertoire.svg" alt="Illustrative antibody repertoire animation" width="82%"/>
+</p>
+
+**Primary study — [OSD-316 / GLDS-316 / PRJNA627324](https://osdr.nasa.gov/bio/repo/data/studies/OSD-316)**
+
+- Original study: *Plasticity of the human IgM repertoire in response to a long-term spaceflight.*
+- The source study describes IgM repertoire sequencing from five cosmonauts at preflight, in-flight, and postflight sampling windows, with control subjects.
+- Our proposed reanalysis emphasizes participant-resolved clonotype persistence and turnover, shared versus individual trajectories, and baseline-relative postflight recovery.
+- This is a small observational dataset; it cannot support broad population-level or causal conclusions by itself.
+
+#### Precision Health — pilot evidence figures
+
+| IGH germline assignment rates | Productivity-field parsing audit |
+|---|---|
+| ![OSD-316 IGH assignment rates](outputs/precision_health/figures/fig01_osd316_igh_assignment_rates.svg) | ![OSD-316 productivity parse audit](outputs/precision_health/figures/fig02_osd316_productivity_parse.svg) |
+
+The deterministic pilot processed 2,000 reads from each of 33 sequencing runs (66,000 reads total) using IgBLAST 1.22.0 and OGRDB human IGH reference release 10. Complete V/D/J assignment was 96.4939%. The initial productivity-field parse classified 60,252 reads as **UNCLASSIFIED**; this is an unresolved technical parsing/annotation limitation, not evidence of biological nonproductivity.
+
+A subsequent working-analysis audit reported 33/33 ENA-to-OSDR run/sample matches and 33/33 participant- and group-label agreements. Only aggregate counts are currently public; the row-level crosswalk and validation log are still required for independent reproduction. Participant-level trajectories and clinical biomarkers have not been established.
+
+[Open the Precision Health evidence package](outputs/precision_health/README.md) · [Read the detailed research record](docs/precision_health_research.md)
+
+## Learn: a short tutorial
+
+New to space biology or OSDR? Start with **[docs/quickstart.md](docs/quickstart.md)**. It explains the challenge, the NASA connection, the datasets used here, and how to explore the data.
+
+Official learning resources maintained by NASA's OSDR team:
+
+1. [OSDR Tutorials — full documentation](https://osdr-tutorials.readthedocs.io/en/latest/)
+2. [Access data in OSDR](https://osdr-tutorials.readthedocs.io/en/latest/pages/guides/access_osdr_data.html)
+3. [Navigate an OSDR study page](https://osdr-tutorials.readthedocs.io/en/latest/pages/guides/navigate_an_osdr_study_page.html)
+4. [Explore data visualizations](https://osdr-tutorials.readthedocs.io/en/latest/pages/guides/data_visualization_portal.html)
+5. [NASA OSDR Visualization Portal](https://visualization.osdr.nasa.gov/)
+
+### A beginner's workflow
+
+1. **Understand the question:** choose Space Crops or Precision Health; keep their evidence separate.
+2. **Open the source record:** use the OSDR study links above and verify the study ID, version, DOI, organism, assay, samples, and project metadata.
+3. **Inspect the files:** distinguish raw reads/counts from processed data and metadata; record source versions and retrieval dates.
+4. **Reproduce the analysis:** use the relevant notebooks and documented dependencies in this repository.
+5. **Interpret cautiously:** exploratory figures are not proof of causality, clinical utility, or operational readiness. Report limitations and validation status alongside results.
+
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| [space_crops/](space_crops/) | Space Crops track notes and dataset separation |
+| [precision_health/](precision_health/) | Precision Health track notes |
+| [notebooks/](notebooks/) | Reproducible and exploratory analysis notebooks |
+| [outputs/figures/](outputs/figures/) | Space Crops OSD-678 pilot figures |
+| [outputs/precision_health/](outputs/precision_health/) | Precision Health aggregate tables, SVG figures, and captions |
+| [docs/quickstart.md](docs/quickstart.md) | Plain-language project and OSDR tutorial |
+| [docs/research_strategy.md](docs/research_strategy.md) | Two-track research strategy |
+| [docs/submission_plan.md](docs/submission_plan.md) | Competition planning |
+
+## Reproducibility and scientific safeguards
+
+- Install shared dependencies with `python -m pip install -r requirements.txt`.
+- GitHub Actions validates notebook JSON structure and derived CSV syntax/column consistency. It does not execute notebooks, rerun the biology, or validate scientific conclusions.
 - Do not commit raw FASTQ files, restricted data, credentials, or private competition materials.
-- Keep source datasets and derived outputs distinguishable; this repository's code does not change NASA source-data reuse terms.
-- Preserve study, assay, sample, participant, and sequencing-run identifiers.
-- Keep human, animal, and plant evidence categories separate.
+- Keep plant and human evidence separate; do not infer human outcomes from plant datasets.
 - Do not infer causality from observational flight/ground comparisons.
-- Do not present candidate molecular features as validated clinical biomarkers or operational countermeasures without independent validation.
-- AI assistance used in preparing competition materials is disclosed in each proposal's AI use statement.
+- Do not label candidate molecular features as validated clinical biomarkers or operational countermeasures without independent validation.
+- AI assistance is disclosed in the competition proposal materials.
 
-## Competition submissions
+## Competition and official sources
 
-Space Crops and Precision Health are maintained as **separate proposals and separate submissions**. Proposal PDFs and submission-only materials remain in private working storage rather than this public repository. This repository does not claim that either proposal has been uploaded to DrivenData.
+- **Competition:** [DrivenData — Data to Discovery](https://www.drivendata.org/competitions/314/data-to-discovery-propose/)
+- **Challenge overview:** [OSDR Data to Discovery Challenge site](https://osdr.datatodiscoverychallenge.com/)
+- **NASA OSDR:** [NASA Science — OSDR](https://science.nasa.gov/biological-physical/data/osdr/)
+- **NASA OSDR project listing:** [NASA TechPort — OSDR](https://techport.nasa.gov/projects/145034)
+- **NASA plant research:** [Plant Biology Program](https://science.nasa.gov/biological-physical/focus-areas/plant-biology/)
+- **NASA OSDR tutorials:** [OSDR Tutorials](https://osdr-tutorials.readthedocs.io/en/latest/)
 
-- [DrivenData — Data to Discovery](https://www.drivendata.org/competitions/314/data-to-discovery-propose/page/996/)
-- [NASA Open Science Data Repository](https://osdr.nasa.gov/)
-- [OSDR Biological Data API](https://visualization.osdr.nasa.gov/biodata/api/)
+---
+
+*Frontier BioDiscovery is an independent participant research project using publicly available NASA OSDR data. NASA and DrivenData names are used to identify the source program and competition; no NASA endorsement is implied. Conceptual animations are original explanatory illustrations, not NASA imagery or scientific results.*
