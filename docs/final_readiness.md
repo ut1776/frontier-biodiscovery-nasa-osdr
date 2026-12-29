@@ -60,7 +60,7 @@ This checklist separates what is present in the public repository from work that
 
 ## What CI does and does not mean
 
-The GitHub Actions workflow checks structural integrity: notebook JSON shape, CSV syntax/column consistency, referenced local README assets, and well-formed SVG XML. It does not run notebooks, download NASA data, rerun bioinformatics, assess statistical validity, independently reproduce the crosswalk, or interact with DrivenData.
+The GitHub Actions workflow checks repository structure, required figure assets, remote and local README image links, notebook JSON shape, CSV syntax/column consistency, SVG XML, and PDF signatures for any proposal PDFs committed under `submission/`. The proposal PDFs are currently kept in private working storage and are therefore not inspected by public-repository CI. The workflow does not execute notebooks, download NASA data, rerun bioinformatics, assess statistical validity, independently reproduce the crosswalk, or interact with DrivenData.
 
 ## Official references
 
