@@ -1,0 +1,5 @@
+measure,assigned_reads,total_sampled_reads,assignment_rate_percent
+V assignment,65997,66000,99.9955
+D assignment,63750,66000,96.5909
+J assignment,65932,66000,99.8970
+Complete VDJ assignment,63686,66000,96.4939
