@@ -15,7 +15,7 @@ This checklist separates what is present in the public repository from work that
 - [x] Space Crops gallery explicitly labels its figures as OSD-678 supporting-pilot outputs, not OSD-971 results.
 - [x] Precision Health pilot figures and aggregate evidence tables are published with caveats.
 - [x] NASA/DrivenData relationship is described without implying team affiliation or endorsement.
-- [x] GitHub Actions structural checks cover notebooks, derived CSVs, local README links, and SVG XML.
+- [x] GitHub Actions structural checks cover required repository paths, figure assets, remote/local README image links, notebooks, derived CSVs, SVG XML, and PDF signatures for any proposal PDFs committed under `submission/`.
 - [ ] Remove obsolete merged branches. The available connected GitHub actions in this workspace do not expose branch deletion; use GitHub's [Branches page](https://github.com/ut1776/frontier-biodiscovery-nasa-osdr/branches) to delete only the three obsolete branches after confirming `main` contains the desired work.
 
 ## Space Crops — scientific completion gates
