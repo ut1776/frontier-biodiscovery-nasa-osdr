@@ -1,0 +1,4 @@
+validation_check,passed,observed,expected,source_status,interpretation
+ENA run to OSDR sample match,33,33,33,"Reported subsequent working-analysis audit","Aggregate validation only; row-level crosswalk CSV is not included in this repository package."
+Participant agreement,33,33,33,"Reported subsequent working-analysis audit","Agreement count reported for the 33 matched runs; participant identifiers are not reproduced here."
+Group agreement,33,33,33,"Reported subsequent working-analysis audit","Agreement count reported for the 33 matched runs; group labels are not reproduced here."
