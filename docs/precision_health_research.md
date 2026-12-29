@@ -72,7 +72,7 @@ A subsequent accession-based ENA-to-OSDR crosswalk audit reported:
 - 33/33 participant agreements;
 - 33/33 group agreements.
 
-The working analysis generated `osd316_accession_based_sample_crosswalk.csv`. At the status date of this document, that CSV has not yet been committed to the public repository. Therefore, this document records the reported validation result but does not claim that another researcher can yet reproduce the crosswalk from the repository alone. The CSV and its retrieval/provenance details should be committed before the crosswalk is treated as repository-complete.
+The working analysis generated `osd316_accession_based_sample_crosswalk.csv`, but the row-level artifact was not available in the repository working context during this update. The repository therefore records the three aggregate 33/33 results in [osd316_crosswalk_validation_summary.csv](../outputs/precision_health/tables/osd316_crosswalk_validation_summary.csv) and does not claim independent row-level reproducibility. Participant identifiers, timepoints, and per-run mappings have not been recreated. The original CSV and retrieval/provenance details remain a required follow-up.
 
 ## 5. Primary analysis plan
 
@@ -126,3 +126,15 @@ Do not commit raw FASTQ files or restricted source data. Commit code, permitted 
 ## 10. Submission record
 
 The final Precision Health proposal is maintained in private working storage. The public repository records the research plan and reproducibility status; it does not contain the private submission PDF and does not claim that a DrivenData upload has occurred.
+
+
+## 11. Repository evidence package (28 December 2026)
+
+The committed [Precision Health evidence package](../outputs/precision_health/README.md) contains:
+
+- aggregate V/D/J and complete V/D/J pilot assignment counts and rates;
+- the 66,000-read productivity-field classification audit;
+- aggregate crosswalk validation counts (33/33 run-to-sample, participant, and group checks);
+- two scalable SVG figures with publication-style captions.
+
+The figures are based only on aggregate values reproduced in Notebook 05's source-validation output. No 33-point run-level plot, participant trajectory, clonotype result, or full-depth biological conclusion is represented. The row-level crosswalk CSV remains unavailable and is not fabricated.

@@ -29,7 +29,7 @@ The proposal, *Individual IgM Antibody-Repertoire Dynamics During Long-Duration 
 - **Metadata crosswalk:** a subsequent ENA-to-OSDR audit matched 33/33 sequencing runs, with 33/33 participant agreements and 33/33 group agreements. The audit CSV is part of the working analysis and should be committed with its provenance before treating the mapping as independently reproducible from this repository.
 - **Inference limits:** five cosmonauts and four controls do not support broad population-level or causal claims. Unequal follow-up schedules, read subsampling, and assay/metadata limitations must remain explicit. Read-based estimates are not absolute B-cell counts, and non-detection is not proof of biological absence.
 
-The detailed evidence ledger, current status, and Phase 2 analysis plan are in [docs/precision_health_research.md](docs/precision_health_research.md).
+The detailed evidence ledger, current status, and Phase 2 analysis plan are in [docs/precision_health_research.md](docs/precision_health_research.md). The repository now also contains a [Precision Health evidence package](outputs/precision_health/README.md) with aggregate CSV tables, scalable SVG figures, captions, and provenance notes. The crosswalk summary records the reported 33/33 checks; the row-level crosswalk CSV remains outstanding.
 
 ### Precision Health notebooks
 
@@ -39,7 +39,7 @@ The detailed evidence ledger, current status, and Phase 2 analysis plan are in [
 4. [Spaceflight nutrition cross-study validation](<notebooks/Precision%20Health/04-spaceflight-nutrition-cross-study-validation.ipynb>)
 5. [Integrated findings and mission implications](<notebooks/Precision%20Health/05-precision-health-integrated-findings-mission.ipynb>)
 
-Notebook 05 is an exploratory synthesis and includes an earlier OSD-316 participant-mapping status. The later 33/33 crosswalk validation is described in the research-status document; its audit artifact still needs to be added to the repository. Do not treat the notebook's earlier “mapping not available” output as the current status.
+Notebook 05 is an exploratory synthesis and includes an earlier OSD-316 participant-mapping status. A subsequent working-analysis audit reported 33/33 run-to-sample matches, 33/33 participant agreements, and 33/33 group agreements. The repository includes aggregate validation counts only; the row-level crosswalk CSV is still outstanding. Do not treat the notebook's earlier “mapping not available” output as the current status.
 
 ## Space Crops
 

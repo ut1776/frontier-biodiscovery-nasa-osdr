@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">OSD-316 IgM pilot V(D)J assignment rates</title><desc id="desc">Horizontal bar chart of V, D, J and complete VDJ assignment rates from 66,000 sampled reads across 33 sequencing runs.</desc>
+<rect width="1200" height="720" fill="#f7f9fc"/><rect x="48" y="42" width="1104" height="636" rx="22" fill="#fff" stroke="#dce4ed"/>
+<text x="92" y="112" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#17324d">IGH germline assignment performance</text>
+<text x="92" y="153" font-family="Arial,sans-serif" font-size="18" fill="#5b6b7b">OSD-316 deterministic pilot · 33 runs · 2,000 reads per run · n = 66,000</text>
+<line x1="330" y1="210" x2="1050" y2="210" stroke="#dce4ed" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#607080"><text x="330" y="194" text-anchor="middle">0%</text><text x="510" y="194" text-anchor="middle">25%</text><text x="690" y="194" text-anchor="middle">50%</text><text x="870" y="194" text-anchor="middle">75%</text><text x="1050" y="194" text-anchor="middle">100%</text></g>
+<g stroke="#e6ebf1"><line x1="330" y1="210" x2="330" y2="555"/><line x1="510" y1="210" x2="510" y2="555"/><line x1="690" y1="210" x2="690" y2="555"/><line x1="870" y1="210" x2="870" y2="555"/><line x1="1050" y1="210" x2="1050" y2="555"/></g>
+<g font-family="Arial,sans-serif" font-size="22" fill="#243b53"><text x="285" y="278" text-anchor="end">V assignment</text><text x="285" y="358" text-anchor="end">D assignment</text><text x="285" y="438" text-anchor="end">J assignment</text><text x="285" y="518" text-anchor="end">Complete VDJ</text></g>
+<rect x="330" y="244" width="719.97" height="42" rx="9" fill="#2878a5"/><rect x="330" y="324" width="695.45" height="42" rx="9" fill="#249a91"/><rect x="330" y="404" width="719.26" height="42" rx="9" fill="#d69e36"/><rect x="330" y="484" width="694.76" height="42" rx="9" fill="#d66a58"/>
+<g font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#17324d"><text x="1066" y="273">99.9955%</text><text x="1042" y="353">96.5909%</text><text x="1066" y="433">99.8970%</text><text x="1042" y="513">96.4939%</text></g>
+<rect x="92" y="584" width="1016" height="58" rx="12" fill="#fff4e5" stroke="#f0d6ad"/><text x="118" y="620" font-family="Arial,sans-serif" font-size="17" fill="#80551c">Annotation assignment rates only—not productive B-cell frequencies or clonotype counts.</text>
+<text x="92" y="666" font-family="Arial,sans-serif" font-size="13" fill="#7b8794">Source: OSD-316 IgBLAST 1.22.0 pilot · OGRDB human IGH reference release 10</text></svg>
